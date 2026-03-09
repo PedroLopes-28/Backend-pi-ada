@@ -6,7 +6,7 @@ import path from "path"
 
 
 const app=express();
-const port=process.env.PORT;
+
 
 app.use(express.json());
 app.use(cors({origin: process.env.FRONTEND_URL}));
@@ -27,7 +27,5 @@ app.use((err:Error, request:Request, response:Response, next:NextFunction )=>{
 })
 
 
-app.listen(port,()=>{
-    console.log(`Servidor rodando na porta ${port} - Projeto final - Web`)
-})
+
 
